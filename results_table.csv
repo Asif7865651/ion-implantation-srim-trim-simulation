@@ -1,0 +1,9 @@
+Run,Ion,Energy_keV,Target,N_ions_stopped,Rp_simulated_A,StraggleRp_simulated_A,SkewNormal_a
+As_150keV_Si,As,150.0,Si,10000,1035.6,347.7,1.581
+As_50keV_Si,As,50.0,Si,10000,401.7,142.1,2.153
+B_150keV_Si,B,150.0,Si,9754,4449.0,909.6,-4.87
+B_150keV_SiC,B,150.0,SiC,9992,2856.8,521.9,-3.012
+B_50keV_Si,B,50.0,Si,9920,1743.1,542.7,-2.516
+B_50keV_SiC,B,50.0,SiC,9975,1133.6,316.2,-2.446
+P_150keV_Si,P,150.0,Si,9477,1939.9,589.2,-3.524
+P_50keV_Si,P,50.0,Si,9984,711.3,286.1,0.928
