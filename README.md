@@ -59,26 +59,3 @@ This run shows the largest deviation from a Gaussian profile in the dataset (ske
 - **Model choice matters, but not always:** in some regimes (e.g., P at 50 keV, skewness ≈ 0.93) a simple Gaussian is nearly indistinguishable from the true simulated profile. In others (e.g., B at 150 keV, skewness ≈ -4.87) the Gaussian is a poor approximation and a skewed model is necessary to accurately capture the true implant depth distribution.
 
 ## Repository Structure
-
-```
-srim_analysis/
-├── README.md
-├── analyze.py            # Parses RANGE_3D.txt files, fits distributions, generates plots
-├── results_table.csv     # Summary table of all 8 runs
-├── data/                 # Raw TRIM output (per-ion depth data)
-└── plots/                # Generated profile comparison plots
-```
-
-## Tools Used
-
-- **SRIM/TRIM-2013** — Monte Carlo ion transport simulation
-- **Python** — pandas, numpy, matplotlib, scipy (`scipy.stats.skewnorm` for the asymmetric fit)
-
-## Running the Analysis
-
-```bash
-pip install pandas matplotlib scipy numpy
-python analyze.py
-```
-
-Expects `RANGE_3D.txt` files (named `Ion_EnergykeV_Target_RANGE.txt`) inside a `data/` folder. Outputs profile plots to `plots/` and a summary table to `results_table.csv`.
